@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pop Ice Station — Minuman Segar Kekinian</title>
+  <meta name="description" content="Pop Ice Station menghadirkan minuman Pop Ice segar dengan berbagai rasa favorit. Sensasi dingin, manis, dan menyegarkan setiap tegukan!" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Fredoka+One&display=swap" rel="stylesheet">
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-11403828051"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-11403828051');
+</script>
+  <style>
+    :root {
+      --primary: #38bdf8;
+      --accent: #bae6fd;
+      --dark: #0c4a6e;
+      --light: #e0f7ff;
+      --bg: #f0faff;
+      --text: #083344;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), #60a5fa);
+      color: #fff;
+      text-align: center;
+      padding: 28px 20px;
+      font-family: "Fredoka One", cursive;
+      font-size: 42px;
+      letter-spacing: 1px;
+      text-shadow: 2px 3px 10px rgba(0,0,0,0.25);
+    }
+
+    nav {
+      background: var(--dark);
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 14px 10px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 25px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background: var(--accent);
+      color: var(--dark);
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1584277261979-52d13aa3a49a?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 160px 20px;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.35);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 70px);
+      font-family: "Fredoka One", cursive;
+      margin-bottom: 14px;
+      color: #fff;
+      text-shadow: 2px 4px 8px rgba(0,0,0,0.3);
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: #e0faff;
+      font-weight: 400;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 14px 35px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 18px 20px;
+      text-align: center;
+    }
+
+    .card h3 {
+      font-family: "Fredoka One", cursive;
+      font-size: 21px;
+      color: var(--primary);
+      margin: 0 0 8px;
+    }
+
+    .card p {
+      font-size: 15px;
+      color: #475569;
+      margin-bottom: 12px;
+    }
+
+    .price {
+      font-weight: 700;
+      color: var(--dark);
+      font-size: 17px;
+      background: var(--light);
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 12px;
+    }
+
+    footer {
+      background: var(--dark);
+      color: #e0faff;
+      text-align: center;
+      padding: 40px 10px;
+      font-size: 15px;
+      margin-top: 50px;
+      line-height: 1.6;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        font-size: 34px;
+      }
+      .hero {
+        padding: 100px 20px;
+      }
+      .card img {
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>Pop Ice Station</header>
+
+  <nav>
+    <a href="#">Beranda</a>
+    <a href="#">Menu</a>
+    <a href="#">Promo</a>
+    <a href="#">Tentang Kami</a>
+    <a href="#">Kontak</a>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Minuman Pop Ice Paling Segar</h1>
+      <p>Rasakan sensasi dingin dan manisnya Pop Ice berbagai rasa favorit. Bikin harimu makin ceria dan segar!</p>
+    </div>
+  </section>
+
+  <section class="products">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1621371906496-b48baf0f5b6c?auto=format&fit=crop&w=900&q=80" alt="Pop Ice Cokelat">
+      <div class="card-content">
+        <h3>Pop Ice Cokelat</h3>
+        <p>Rasa klasik yang tak pernah salah — manis, lembut, dan bikin nagih setiap seruputannya.</p>
+        <div class="price">Rp 10.000</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1621371913770-fc2cbff3b91f?auto=format&fit=crop&w=900&q=80" alt="Pop Ice Stroberi">
+      <div class="card-content">
+        <h3>Pop Ice Stroberi</h3>
+        <p>Segarnya stroberi asli berpadu dengan es lembut yang nyegerin tenggorokan.</p>
+        <div class="price">Rp 9.000</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1621371920581-87a0c546abef?auto=format&fit=crop&w=900&q=80" alt="Pop Ice Blueberry">
+      <div class="card-content">
+        <h3>Pop Ice Blueberry</h3>
+        <p>Warna cerah, rasa manis asam yang pas, bikin suasana makin happy!</p>
+        <div class="price">Rp 11.000</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1621371915360-3659b9e34b1b?auto=format&fit=crop&w=900&q=80" alt="Pop Ice Cappuccino">
+      <div class="card-content">
+        <h3>Pop Ice Cappuccino</h3>
+        <p>Kopi susu dingin versi Pop Ice — nikmat buat pecinta rasa creamy dan bold.</p>
+        <div class="price">Rp 12.000</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="yr"></span> Pop Ice Station — <a href="#">www.popicestation.id</a><br>
+    Seteguk segar, sejuta keceriaan ❄️🧊
+  </footer>
+
+  <script>
+    document.getElementById("yr").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
